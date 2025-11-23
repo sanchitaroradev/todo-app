@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-do list</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="todo-app">
+
+            <!-- Header  -->
+            <header class="todo-header">
+                <h1>Todo List</h1>
+                <p class="tagline">Organize today, conquer tomorrow</p>
+            </header>
+
+            <!-- Adding to-do -->
+            <div class="todo-input-container">
+                <input type="text" id="todo-input" placeholder="Add a task" autocomplete="off">
+                <button id="add-task-btn">Add</button>
+            </div>
+
+            <!-- Filtering to-do buttons-->
+            <div class="filter-container" id="filter-box">
+                <button class="filter-btn" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+
+            <!-- To-Do List -->
+            <ul class="todo-list" id="todoList">
+                <li class="todo-item completed">
+                    <input type="checkbox" class="todo-check" checked>
+                    <span class="todo-text">Watch a tutorial</span>
+                    <button class="delete-todo">x</button>
+                </li>
+                <li class="todo-item">
+                    <input type="checkbox" class="todo-check">
+                    <span class="todo-text">Code it yourself</span>
+                    <button class="delete-todo">x</button>
+                </li>
+                <li class="todo-item">
+                    <input type="checkbox" class="todo-check">
+                    <span class="todo-text">Note what you learned</span>
+                    <button class="delete-todo">x</button>
+                </li>
+            </ul>
+
+            <!-- footer  -->
+            <footer class="todo-footer">
+                <span class="items-left"> <span id="remaining-count"></span> items left</span>
+                <button class="clear-completed" id="clearCompleted">Clear Completed</button>
+            </footer>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
